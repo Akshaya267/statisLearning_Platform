@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Quick Solver</title>
+
+<script>
+let password = prompt("Enter Password");
+
+if(password !== "nec2024"){
+    document.addEventListener("DOMContentLoaded", function(){
+        document.body.innerHTML = `
+            <div style="display:flex; justify-content:center; align-items:center; height:100vh; font-size:2rem;">
+                Access Denied ❌
+            </div>
+        `;
+    });
+}
+</script>
+
+</head>
+
+<body>
+
+<div id="mainContent">
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick-Solver | Complete Statistical Learning Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', 'Poppins', system-ui, sans-serif;
+            background: linear-gradient(135deg, #e6f0ff 0%, #d4e4ff 50%, #c2d8ff 100%);
+            min-height: 100vh;
+            font-size: 18px;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            border-radius: 28px;
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.15);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 40px rgba(59, 130, 246, 0.2);
+        }
+        
+        .college-header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            border-radius: 28px;
+            padding: 40px 35px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            text-align: center;
+        }
+        
+        .college-header h1 {
+            font-size: 2.8rem;
+            font-weight: bold;
+        }
+        
+        .college-header p {
+            font-size: 1.2rem;
+            margin-top: 8px;
+        }
+        
+        .college-logo {
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .college-logo i {
+            font-size: 40px;
+            color: #2a5298;
+        }
+        
+        .tab-btn {
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            background: rgba(59, 130, 246, 0.1);
+            color: #1e3c72;
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            font-size: 16px;
+        }
+        
+        .tab-btn:hover {
+            background: #2a5298;
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .tab-active {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            border-color: transparent;
+            box-shadow: 0 5px 15px rgba(30, 60, 114, 0.3);
+        }
+        
+        .formula-card {
+            background: white;
+            border-radius: 20px;
+            padding: 24px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+            border-left: 6px solid #2a5298;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            font-size: 16px;
+        }
+        
+        .formula-card:hover {
+            transform: translateX(5px);
+            border-left-color: #1e3c72;
+        }
+        
+        .critical-table {
+            background: white;
+            border-radius: 20px;
+            overflow-x: auto;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            font-size: 14px;
+        }
+        
+        .critical-table table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+        
+        .critical-table th {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 12px 8px;
+            font-weight: 600;
+            font-size: 15px;
+        }
+        
+        .critical-table td {
+            padding: 10px 8px;
+            text-align: center;
+            border-bottom: 1px solid #e2e8f0;
+            color: #2d3748;
+            font-size: 14px;
+        }
+        
+        .critical-table tr:hover {
+            background: #f0f4ff;
+        }
+        
+        .section-title {
+            color: #1e3c72;
+            border-bottom: 3px solid #2a5298;
+            display: inline-block;
+            padding-bottom: 8px;
+            margin-bottom: 25px;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        
+        .sub-title {
+            color: #2a5298;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin: 25px 0 15px 0;
+            padding-left: 12px;
+            border-left: 4px solid #2a5298;
+        }
+        
+        .badge-blue {
+            background: #e6f0ff;
+            color: #1e3c72;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        
+        .key-feature {
+            background: #f0f4ff;
+            border-radius: 16px;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #2a5298;
+            font-size: 16px;
+        }
+        
+        .step-box {
+            background: #f0f4ff;
+            border-radius: 16px;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #2a5298;
+            font-size: 16px;
+        }
+        
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #d4e4ff;
+            border-radius: 10px;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #2a5298;
+            border-radius: 10px;
+        }
+        
+        .btn-blue {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .btn-blue:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(30, 60, 114, 0.4);
+        }
+        
+        .nav-icon {
+            width: 40px;
+            height: 40px;
+            background: #2a5298;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin-right: 10px;
+        }
+        
+        h1, h2, h3, .section-title, .sub-title {
+            font-weight: 700;
+        }
+        
+        .text-blue-dark {
+            color: #1e3c72;
+        }
+        
+        .bg-blue-light {
+            background: #f0f4ff;
+        }
+        
+        .example-box {
+            background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+            border-radius: 16px;
+            padding: 20px;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+        
+        p, li, .text-gray-700, .text-gray-600 {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+        
+        .text-base {
+            font-size: 16px;
+        }
+        
+        .text-lg {
+            font-size: 18px;
+        }
+        
+        .text-xl {
+            font-size: 20px;
+        }
+        
+        .text-2xl {
+            font-size: 24px;
+        }
+        
+        .text-3xl {
+            font-size: 28px;
+        }
+        
+        .font-mono {
+            font-size: 18px;
+        }
+        
+        .container {
+            max-width: 1400px;
+        }
+        
+        /* Department Footer */
+        .dept-footer {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            border-radius: 20px;
+            padding: 25px 30px;
+            margin-top: 30px;
+            text-align: center;
+            color: white;
+        }
+        
+        .dept-footer p {
+            font-size: 18px;
+            margin: 5px 0;
+        }
+        
+        .dept-footer .developer {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid rgba(255,255,255,0.3);
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+<header class="relative z-10">
+  <div style="display:flex; justify-content:center; margin-top:40px; padding:0 40px;">
+    
+    <!-- Full-width rectangle -->
+    <div style="display:flex; align-items:center; gap:30px; 
+                padding:30px 50px; 
+                background:linear-gradient(135deg, #1e3c72, #2a5298); 
+                border-radius:28px; color:white; 
+                width:100%; max-width:1400px; height:300px;">
+        
+        <!-- Logo -->
+        <div style="width:180px; height:180px; border-radius:50%; overflow:hidden; flex-shrink:0;">
+            <img src="logo.png" alt="College Logo" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+
+        <!-- Texts -->
+        <div style="flex:1; display:flex; flex-direction:column; justify-content:center;">
+            <h1 style="margin:0 0 10px 0; font-size:3.5rem; font-weight:bold;">
+                National Engineering College
+            </h1>
+            <p style="margin:0 0 8px 0; font-size:1.8rem; font-weight:bold;">
+                K.R. Nagar, Kovilpatti | Established: 1984
+            </p>
+            <p style="margin:0; font-size:1.5rem; font-weight:bold;">
+                Department of Artificial Intelligence And Data Science
+            </p>
+        </div>
+
+    </div>
+  </div>
+</header>
+            
+            <div class="text-center mt-4">
+                <div class="inline-flex items-center space-x-3 bg-white/90 backdrop-blur-sm px-8 py-4 rounded-full shadow-md">
+                    <i class="fas fa-bolt text-3xl text-blue-600"></i>
+                    <h1 class="text-3xl font-bold text-blue-800">Quick-Solver</h1>
+                    <span class="badge-blue text-base">Complete Statistical Learning Platform</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-6 py-6">
+        <!-- Navigation Tabs -->
+        <div class="flex flex-wrap gap-3 mb-8 justify-center">
+            <button onclick="showSection('co4')" class="tab-btn" id="tab-co4">📊 CO4: Inferential Statistics</button>
+            <button onclick="showSection('co5')" class="tab-btn" id="tab-co5">📈 CO5: ANOVA & Chi-Square</button>
+            <button onclick="showSection('ztest')" class="tab-btn" id="tab-ztest">📐 Z-Test Guide</button>
+            <button onclick="showSection('ttest')" class="tab-btn" id="tab-ttest">📉 T-Test Guide</button>
+            <button onclick="showSection('ftest')" class="tab-btn" id="tab-ftest">📊 F-Test Guide</button>
+            <button onclick="showSection('anova')" class="tab-btn" id="tab-anova">📊 ANOVA Guide</button>
+            <button onclick="showSection('chisquare')" class="tab-btn" id="tab-chisquare">🔲 Chi-Square Guide</button>
+            <button onclick="showSection('tables')" class="tab-btn" id="tab-tables">📋 Statistical Tables</button>
+        </div>
+
+        <!-- CO4: Inferential Statistics Section -->
+        <div id="co4" class="section-content">
+            <div class="glass-card p-8">
+                <h2 class="section-title"> CO4: Inferential Statistics</h2>
+                <p class="text-gray-700 text-lg mb-6">Implement inferential analytics for performing statistical inferences of the data. Topics: Populations, samples, random sampling, Sampling distribution, standard error of the mean, Hypothesis testing, z-test (one-tailed and two-tailed), Estimation, point estimate, confidence interval, effect of sample size.</p>
+                
+                <!-- Populations & Samples -->
+                <h3 class="sub-title">📊 Populations & Samples</h3>
+                <div class="critical-table">
+                    <table class="w-full">
+                        <thead><tr><th>Name / Description</th><th>Formula</th></tr></thead>
+                        <tbody>
+                            <tr><td class="font-semibold">Population mean (μ)</td><td class="font-mono">μ = (Σxᵢ) / N</td></tr>
+                            <tr><td class="font-semibold">Population variance (σ²)</td><td class="font-mono">σ² = Σ(xᵢ - μ)² / N</td></tr>
+                            <tr><td class="font-semibold">Population std deviation (σ)</td><td class="font-mono">σ = √[Σ(xᵢ - μ)² / N]</td></tr>
+                            <tr><td class="font-semibold">Sample mean (x̄)</td><td class="font-mono">x̄ = (Σxᵢ) / n</td></tr>
+                            <tr><td class="font-semibold">Sample variance (s²)</td><td class="font-mono">s² = Σ(xᵢ - x̄)² / (n - 1)</td></tr>
+                            <tr><td class="font-semibold">Sample std deviation (s)</td><td class="font-mono">s = √[Σ(xᵢ - x̄)² / (n - 1)]</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Sampling Distribution & Standard Error -->
+                <h3 class="sub-title">📈 Sampling Distribution — Standard Error of the Mean</h3>
+                <div class="critical-table">
+                    <table class="w-full"><thead><tr><th>Name / Description</th><th>Formula</th></tr></thead>
+                    <tbody>
+                        <tr><td class="font-semibold">Standard Error of Mean (SEM)</td><td class="font-mono">σ_x̄ = σ / √n</td></tr>
+                        <tr><td class="font-semibold">SEM when σ is unknown</td><td class="font-mono">SE = s / √n</td></tr>
+                        <tr><td class="font-semibold">z-score of sample mean</td><td class="font-mono">z = (x̄ - μ) / (σ / √n)</td></tr>
+                    </tbody></table>
+                </div>
+
+                <!-- Critical Values Reference Table from PDF -->
+                <h3 class="sub-title">📋 Critical Values Reference Table</h3>
+                <div class="critical-table">
+                    <table class="w-full"><thead><tr><th>Confidence</th><th>Level of significance</th><th>alpha/2</th><th>z (one-tail)</th><th>z (two-tail)</th></tr></thead>
+                    <tbody>
+                        <tr><td>90%</td><td>10%</td><td>0.05</td><td>1.2816</td><td>1.6449</td></tr>
+                        <tr><td>95%</td><td>5%</td><td>0.025</td><td>1.6449</td><td>1.9600</td></tr>
+                        <tr><td>99%</td><td>1%</td><td>0.005</td><td>2.3263</td><td>2.5758</td></tr>
+                    </tbody></table>
+                </div>
+
+                <!-- Confidence Interval -->
+                <h3 class="sub-title">📊 Confidence Interval</h3>
+                <div class="critical-table">
+                    <table class="w-full"><thead><tr><th>Name / Description</th><th>Formula</th></tr></thead>
+                    <tbody>
+                        <tr><td class="font-semibold">CI for μ (σ known)</td><td class="font-mono">x̄ ± z_{α/2} · (σ / √n)</td></tr>
+                        <tr><td class="font-semibold">CI for μ (σ unknown, large n)</td><td class="font-mono">x̄ ± z_{α/2} · (s / √n)</td></tr>
+                        <tr><td class="font-semibold">CI for μ (σ unknown, small n)</td><td class="font-mono">x̄ ± t_{α/2, n-1} · (s / √n)</td></tr>
+                        <tr><td class="font-semibold">Margin of error (E)</td><td class="font-mono">E = z_{α/2} · (σ / √n)</td></tr>
+                    </tbody></table>
+                </div>
+
+                <!-- Effect of Sample Size -->
+                <div class="formula-card mt-4">
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">📌 Effect of Sample Size</h3>
+                    <p class="text-gray-700">As sample size (n) increases:</p>
+                    <ul class="list-disc list-inside mt-2 space-y-1">
+                        <li>Standard Error (σ/√n) <strong>decreases</strong></li>
+                        <li>Margin of Error <strong>decreases</strong></li>
+                        <li>Confidence Interval becomes <strong>narrower</strong></li>
+                        <li>Estimate becomes more <strong>precise</strong></li>
+                        <li>Test statistic becomes <strong>larger</strong> (more power to detect differences)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- CO5: ANOVA & Chi-Square Section -->
+        <div id="co5" class="section-content hidden">
+            <div class="glass-card p-8">
+                <h2 class="section-title"> CO5: Analysis of Variance (ANOVA) & Chi-Square Tests</h2>
+                <p class="text-gray-700 text-lg mb-6">Analyze the variances in the data using ANOVA, t-test for one sample, sampling distribution of t, t-test for two independent samples, p-value, F-test, ANOVA, Two factor experiments, Chi-square tests.</p>
+                
+                <!-- One-Sample t-Test -->
+                <h3 class="sub-title">📊 One-Sample t-Test & Sampling Distribution of t</h3>
+                <div class="critical-table"><table class="w-full"><thead><tr><th>Name / Description</th><th>Formula</th></tr></thead>
+                <tbody>
+                    <tr><td class="font-semibold">t-statistic (one sample)</td><td class="font-mono">t = (x̄ - μ₀) / (s / √n)</td></tr>
+                    <tr><td class="font-semibold">Degrees of freedom</td><td class="font-mono">df = n - 1</td></tr>
+                    <tr><td class="font-semibold">Standard error of mean (SE)</td><td class="font-mono">SE = s / √n</td></tr>
+                </tbody></table></div>
+
+                <!-- F-Test -->
+                <h3 class="sub-title">📊 F-Test (Test for Equality of Variances)</h3>
+                <div class="critical-table"><table class="w-full"><thead><tr><th>Name / Description</th><th>Formula</th></tr></thead>
+                <tbody>
+                    <tr><td class="font-semibold">F-statistic</td><td class="font-mono">F = s₁² / s₂²</td></tr>
+                    <tr><td class="font-semibold">df numerator</td><td class="font-mono">df₁ = n₁ - 1</td></tr>
+                    <tr><td class="font-semibold">df denominator</td><td class="font-mono">df₂ = n₂ - 1</td></tr>
+                    <tr><td class="font-semibold">Decision rule</td><td class="font-mono">Reject H₀ if F > F_{α, df₁, df₂}</td></tr>
+                </tbody></table></div>
+
+                <!-- One-Way ANOVA -->
+                <h3 class="sub-title">📊 One-Way ANOVA Table</h3>
+                <div class="critical-table"><table class="w-full"><thead><tr><th>Source of Variation</th><th>SS</th><th>df</th><th>MS</th><th>F</th></tr></thead>
+                <tbody>
+                    <tr><td class="font-semibold">Between Groups (Treatment)</td><td>SSB</td><td>k - 1</td><td>SSB / (k-1)</td><td>MSB / MSW</td></tr>
+                    <tr><td class="font-semibold">Within Groups (Error)</td><td>SSW</td><td>N - k</td><td>SSW / (N-k)</td><td>—</td></tr>
+                    <tr><td class="font-semibold">Total</td><td>SST</td><td>N - 1</td><td>—</td><td>—</td></tr>
+                </tbody></table></div>
+
+                <!-- Chi-Square Test -->
+                <h3 class="sub-title">🔲 Chi-Square Test - Goodness of Fit</h3>
+                <div class="critical-table"><table class="w-full"><thead><tr><th>Name / Description</th><th>Formula</th></tr></thead>
+                <tbody>
+                    <tr><td class="font-semibold">Chi-square statistic</td><td class="font-mono">χ² = Σ [(Oᵢ - Eᵢ)² / Eᵢ]</td></tr>
+                    <tr><td class="font-semibold">Expected frequency</td><td class="font-mono">Eᵢ = n · pᵢ</td></tr>
+                    <tr><td class="font-semibold">Degrees of freedom</td><td class="font-mono">df = k - 1</td></tr>
+                    <tr><td class="font-semibold">Decision rule</td><td class="font-mono">Reject H₀ if χ² > χ²_{α, df}</td></tr>
+                </tbody></table></div>
+            </div>
+        </div>
+
+        <!-- Z-Test Complete Guide -->
+        <div id="ztest" class="section-content hidden">
+            <div class="glass-card p-8">
+                <h2 class="section-title"> Z-Test - Complete Learning Guide</h2>
+                
+                <div class="key-feature">
+                    <h3 class="text-lg font-bold text-blue-800">🔍 Key Features to Identify Z-Test</h3>
+                    <ul class="list-disc list-inside mt-2">
+                        <li>Population variance (σ²) is <strong>KNOWN</strong></li>
+                        <li>Sample size is <strong>LARGE (n ≥ 30)</strong></li>
+                        <li>Data follows <strong>normal distribution</strong> (or approximately normal)</li>
+                        <li>Testing hypothesis about <strong>population mean</strong></li>
+                        <li>Uses <strong>standard normal distribution</strong> (Z-distribution)</li>
+                    </ul>
+                </div>
+
+                <div class="formula-card">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-3">📐 Formula</h3>
+                    <p class="font-mono text-2xl text-center text-blue-600 my-4">z = (x̄ - μ₀) / (σ / √n)</p>
+                    <p class="text-gray-700">For two-sample: z = (x̄₁ - x̄₂) / √(σ₁²/n₁ + σ₂²/n₂)</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <div class="formula-card">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">📖 Why Use Z-Test?</h3>
+                        <p class="text-gray-700">Z-test is used when we want to compare a sample mean to a known population mean when the population standard deviation is known. It's ideal for large samples because the Central Limit Theorem ensures normality.</p>
+                        <div class="mt-3 bg-blue-50 p-3 rounded-lg">
+                            <strong>When to Apply:</strong>
+                            <ul class="list-disc list-inside mt-1">
+                                <li>Quality control in manufacturing</li>
+                                <li>Testing product weight against standard</li>
+                                <li>Comparing test scores to national average</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="formula-card">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">📝 Step-by-Step Procedure</h3>
+                        <div class="step-box"><strong>Step 1:</strong> State H₀ and H₁ hypotheses</div>
+                        <div class="step-box"><strong>Step 2:</strong> Choose significance level (α = 0.05, 0.01, or 0.10)</div>
+                        <div class="step-box"><strong>Step 3:</strong> Calculate test statistic: z = (x̄ - μ₀) / (σ/√n)</div>
+                        <div class="step-box"><strong>Step 4:</strong> Find critical value from Z-table (from PDF Table A.1)</div>
+                        <div class="step-box"><strong>Step 5:</strong> Apply decision rule and conclude</div>
+                    </div>
+                </div>
+
+                <div class="formula-card mt-4">
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">📊 Example Problem with Solution</h3>
+                    <div class="example-box">
+                        <p class="font-semibold text-blue-700 text-lg">Question:</p>
+                        <p class="text-gray-700 mt-2">A manufacturer claims that the average lifetime of a light bulb is 1000 hours. A sample of 100 bulbs has a mean of 1020 hours with population standard deviation 80 hours. Test at α=0.05 whether the mean is different from 1000 hours.</p>
+                        <p class="font-semibold text-blue-700 mt-4">Step-by-Step Solution:</p>
+                        <ul class="list-decimal list-inside space-y-2 mt-2">
+                            <li><strong>H₀: μ = 1000</strong> (Null hypothesis)</li>
+                            <li><strong>H₁: μ ≠ 1000</strong> (Alternative hypothesis - two-tailed)</li>
+                            <li><strong>α = 0.05</strong> (Significance level)</li>
+                            <li><strong>Calculate z-statistic:</strong> z = (1020 - 1000) / (80/√100) = 20 / 8 = <strong>2.5</strong></li>
+                            <li><strong>Critical value:</strong> From Z-table, for α=0.05 (two-tailed), z_{α/2} = <strong>1.96</strong></li>
+                            <li><strong>Decision:</strong> Since |2.5| > 1.96, <strong class="text-green-600">Reject H₀</strong></li>
+                            <li><strong>Conclusion:</strong> There is sufficient evidence that the mean lifetime is different from 1000 hours.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- T-Test Complete Guide -->
+        <div id="ttest" class="section-content hidden">
+            <div class="glass-card p-8">
+                <h2 class="section-title"> T-Test - Complete Learning Guide</h2>
+                
+                <div class="key-feature">
+                    <h3 class="text-lg font-bold text-blue-800">🔍 Key Features to Identify T-Test</h3>
+                    <ul class="list-disc list-inside mt-2">
+                        <li>Population variance (σ²) is <strong>UNKNOWN</strong></li>
+                        <li>Sample size is <strong>SMALL (n < 30)</strong></li>
+                        <li>Data is approximately <strong>normally distributed</strong></li>
+                        <li>Uses <strong>sample standard deviation (s)</strong> instead of population σ</li>
+                        <li>Uses <strong>t-distribution</strong> with degrees of freedom (df = n-1)</li>
+                    </ul>
+                </div>
+
+                <div class="formula-card">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-3">📐 Formula</h3>
+                    <p class="font-mono text-2xl text-center text-blue-600 my-4">t = (x̄ - μ₀) / (s / √n)</p>
+                    <p class="text-gray-700">Degrees of freedom: <strong>df = n - 1</strong></p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <div class="formula-card">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">📖 Why Use T-Test?</h3>
+                        <p class="text-gray-700">T-test is used when we want to compare a sample mean to a known population mean but the population standard deviation is unknown. It's ideal for small samples and uses the t-distribution which accounts for the extra uncertainty.</p>
+                        <div class="mt-3 bg-blue-50 p-3 rounded-lg">
+                            <strong>When to Apply:</strong>
+                            <ul class="list-disc list-inside mt-1">
+                                <li>Medical research with small patient groups</li>
+                                <li>Educational studies with limited data</li>
+                                <li>Quality control when population variance is unknown</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="formula-card">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">📝 Step-by-Step Procedure</h3>
+                        <div class="step-box"><strong>Step 1:</strong> State H₀ and H₁ hypotheses</div>
+                        <div class="step-box"><strong>Step 2:</strong> Choose α and calculate df = n-1</div>
+                        <div class="step-box"><strong>Step 3:</strong> Calculate t = (x̄ - μ₀) / (s/√n)</div>
+                        <div class="step-box"><strong>Step 4:</strong> Find critical t from t-table (Table A.3 in PDF)</div>
+                        <div class="step-box"><strong>Step 5:</strong> Compare and conclude</div>
+                    </div>
+                </div>
+
+                <div class="formula-card mt-4">
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">📊 Example Problem with Solution</h3>
+                    <div class="example-box">
+                        <p class="font-semibold text-blue-700 text-lg">Question:</p>
+                        <p class="text-gray-700 mt-2">A sample of 25 students has an average score of 75 with standard deviation 8. Test if the population mean is different from 70 at α=0.05.</p>
+                        <p class="font-semibold text-blue-700 mt-4">Step-by-Step Solution:</p>
+                        <ul class="list-decimal list-inside space-y-2 mt-2">
+                            <li><strong>H₀: μ = 70</strong>, <strong>H₁: μ ≠ 70</strong></li>
+                            <li><strong>α = 0.05</strong>, <strong>df = 25 - 1 = 24</strong></li>
+                            <li><strong>Calculate t-statistic:</strong> t = (75 - 70) / (8/√25) = 5 / 1.6 = <strong>3.125</strong></li>
+                            <li><strong>Critical value:</strong> From t-table (df=24, α=0.05 two-tailed) = <strong>2.064</strong></li>
+                            <li><strong>Decision:</strong> Since 3.125 > 2.064, <strong class="text-green-600">Reject H₀</strong></li>
+                            <li><strong>Conclusion:</strong> There is sufficient evidence that the population mean is different from 70.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- F-Test Complete Guide -->
+        <div id="ftest" class="section-content hidden">
+            <div class="glass-card p-8">
+                <h2 class="section-title"> F-Test - Complete Learning Guide</h2>
+                
+                <div class="key-feature">
+                    <h3 class="text-lg font-bold text-blue-800">🔍 Key Features to Identify F-Test</h3>
+                    <ul class="list-disc list-inside mt-2">
+                        <li>Compares <strong>variances</strong> of two populations</li>
+                        <li>Used to test if two samples come from populations with equal variances</li>
+                        <li>Assumes <strong>normal distribution</strong> of data</li>
+                        <li>Uses <strong>F-distribution</strong> with df₁ = n₁-1 and df₂ = n₂-1</li>
+                        <li>Prerequisite for many other tests (like two-sample t-test)</li>
+                    </ul>
+                </div>
+
+                <div class="formula-card">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-3">📐 Formula</h3>
+                    <p class="font-mono text-2xl text-center text-blue-600 my-4">F = s₁² / s₂²</p>
+                    <p class="text-gray-700">df numerator = n₁ - 1, df denominator = n₂ - 1</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <div class="formula-card">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">📖 Why Use F-Test?</h3>
+                        <p class="text-gray-700">F-test is used to compare the variances of two populations. It's often used as a preliminary test before conducting a two-sample t-test to determine whether to use equal variance or unequal variance t-test.</p>
+                        <div class="mt-3 bg-blue-50 p-3 rounded-lg">
+                            <strong>When to Apply:</strong>
+                            <ul class="list-disc list-inside mt-1">
+                                <li>Checking homogeneity of variances</li>
+                                <li>Before performing ANOVA (assumption check)</li>
+                                <li>Quality control comparing variability</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="formula-card">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">📝 Step-by-Step Procedure</h3>
+                        <div class="step-box"><strong>Step 1:</strong> State H₀: σ₁² = σ₂², H₁: σ₁² ≠ σ₂²</div>
+                        <div class="step-box"><strong>Step 2:</strong> Choose significance level α</div>
+                        <div class="step-box"><strong>Step 3:</strong> Calculate F = s₁² / s₂² (larger variance in numerator)</div>
+                        <div class="step-box"><strong>Step 4:</strong> Find critical F from F-table (Table A.3 in PDF)</div>
+                        <div class="step-box"><strong>Step 5:</strong> Reject H₀ if F > F_{α, df₁, df₂}</div>
+                    </div>
+                </div>
+
+                <div class="formula-card mt-4">
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">📊 Example Problem with Solution</h3>
+                    <div class="example-box">
+                        <p class="font-semibold text-blue-700 text-lg">Question:</p>
+                        <p class="text-gray-700 mt-2">Sample 1: n₁=10, s₁²=25; Sample 2: n₂=12, s₂²=16. Test if variances are equal at α=0.05.</p>
+                        <p class="font-semibold text-blue-700 mt-4">Step-by-Step Solution:</p>
+                        <ul class="list-decimal list-inside space-y-2 mt-2">
+                            <li><strong>H₀: σ₁² = σ₂²</strong>, <strong>H₁: σ₁² ≠ σ₂²</strong></li>
+                            <li><strong>α = 0.05</strong></li>
+                            <li><strong>Calculate F-statistic:</strong> F = 25/16 = <strong>1.5625</strong></li>
+                            <li><strong>Degrees of freedom:</strong> df₁ = 10-1 = 9, df₂ = 12-1 = 11</li>
+                            <li><strong>Critical value:</strong> From F-table (α=0.05, df₁=9, df₂=11) ≈ <strong>2.90</strong></li>
+                            <li><strong>Decision:</strong> Since 1.5625 < 2.90, <strong class="text-green-600">Fail to Reject H₀</strong></li>
+                            <li><strong>Conclusion:</strong> No significant evidence that variances are different.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ANOVA Complete Guide -->
+        <div id="anova" class="section-content hidden">
+            <div class="glass-card p-8">
+                <h2 class="section-title"> ANOVA - Complete Learning Guide</h2>
+                
+                <div class="key-feature">
+                    <h3 class="text-lg font-bold text-blue-800">🔍 Key Features to Identify ANOVA</h3>
+                    <ul class="list-disc list-inside mt-2">
+                        <li>Compares <strong>means of THREE or MORE groups</strong> simultaneously</li>
+                        <li>Tests if there are any statistically significant differences between group means</li>
+                        <li>Uses <strong>F-distribution</strong> (F = MSB/MSW)</li>
+                        <li>Assumes normality, independence, and homogeneity of variances</li>
+                        <li>Partitions total variance into between-group and within-group components</li>
+                    </ul>
+                </div>
+
+                <div class="formula-card">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-3">📐 Formula</h3>
+                    <p class="font-mono text-2xl text-center text-blue-600 my-4">F = MSB / MSW</p>
+                    <p class="text-gray-700">MSB = SSB/(k-1), MSW = SSW/(N-k)</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <div class="formula-card">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">📖 Why Use ANOVA?</h3>
+                        <p class="text-gray-700">ANOVA is used when you want to compare means across multiple groups. Instead of doing multiple t-tests (which increases Type I error), ANOVA tests all group means simultaneously.</p>
+                        <div class="mt-3 bg-blue-50 p-3 rounded-lg">
+                            <strong>When to Apply:</strong>
+                            <ul class="list-disc list-inside mt-1">
+                                <li>Comparing multiple treatment groups in experiments</li>
+                                <li>Analyzing effect of different teaching methods</li>
+                                <li>Comparing product quality across multiple factories</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="formula-card">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">📝 Step-by-Step Procedure</h3>
+                        <div class="step-box"><strong>Step 1:</strong> State H₀: μ₁ = μ₂ = μ₃ = ... (all means equal)</div>
+                        <div class="step-box"><strong>Step 2:</strong> Choose α (typically 0.05)</div>
+                        <div class="step-box"><strong>Step 3:</strong> Calculate SSB and SSW</div>
+                        <div class="step-box"><strong>Step 4:</strong> Calculate MSB and MSW</div>
+                        <div class="step-box"><strong>Step 5:</strong> Compute F = MSB/MSW</div>
+                        <div class="step-box"><strong>Step 6:</strong> Compare with critical F from F-table</div>
+                    </div>
+                </div>
+
+                <div class="formula-card mt-4">
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">📊 Example Problem with Solution</h3>
+                    <div class="example-box">
+                        <p class="font-semibold text-blue-700 text-lg">Question:</p>
+                        <p class="text-gray-700 mt-2">Three teaching methods were tested. Group 1: [85,87,86], Group 2: [78,79,80], Group 3: [92,93,91]. Test if there's a significant difference at α=0.05.</p>
+                        <p class="font-semibold text-blue-700 mt-4">Solution:</p>
+                        <ul class="list-decimal list-inside space-y-2 mt-2">
+                            <li><strong>Step 1:</strong> Grand Mean = (85+87+86+78+79+80+92+93+91)/9 = 85.67</li>
+                            <li><strong>Step 2:</strong> SSB = 3[(86-85.67)² + (79-85.67)² + (92-85.67)²] = 254.13</li>
+                            <li><strong>Step 3:</strong> SSW = (85-86)²+(87-86)²+(86-86)² + ... = 14</li>
+                            <li><strong>Step 4:</strong> MSB = 254.13/2 = 127.07, MSW = 14/6 = 2.33</li>
+                            <li><strong>Step 5:</strong> F = 127.07/2.33 = <strong>54.54</strong></li>
+                            <li><strong>Step 6:</strong> Critical F(0.05, 2, 6) = 5.14</li>
+                            <li><strong>Decision:</strong> 54.54 > 5.14, <strong class="text-green-600">Reject H₀</strong> - Significant difference exists</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chi-Square Complete Guide -->
+        <div id="chisquare" class="section-content hidden">
+            <div class="glass-card p-8">
+                <h2 class="section-title"> Chi-Square Test - Complete Learning Guide</h2>
+                
+                <div class="key-feature">
+                    <h3 class="text-lg font-bold text-blue-800">🔍 Key Features to Identify Chi-Square Test</h3>
+                    <ul class="list-disc list-inside mt-2">
+                        <li>Used for <strong>categorical data</strong> (frequencies, not means)</li>
+                        <li>Tests <strong>goodness of fit</strong> (how well observed data fits expected distribution)</li>
+                        <li>Tests <strong>independence</strong> between two categorical variables</li>
+                        <li>Uses <strong>chi-square distribution</strong> (χ²)</li>
+                        <li>Degrees of freedom = (r-1)(c-1) for contingency tables</li>
+                    </ul>
+                </div>
+
+                <div class="formula-card">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-3">📐 Formula</h3>
+                    <p class="font-mono text-2xl text-center text-blue-600 my-4">χ² = Σ[(Oᵢ - Eᵢ)² / Eᵢ]</p>
+                    <p class="text-gray-700">For independence: χ² = ΣᵢΣⱼ [(Oᵢⱼ - Eᵢⱼ)² / Eᵢⱼ]</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <div class="formula-card">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">📖 Why Use Chi-Square Test?</h3>
+                        <p class="text-gray-700">Chi-square test is used when dealing with categorical data. It helps determine if there's a significant association between variables or if observed frequencies match expected frequencies.</p>
+                        <div class="mt-3 bg-blue-50 p-3 rounded-lg">
+                            <strong>When to Apply:</strong>
+                            <ul class="list-disc list-inside mt-1">
+                                <li>Testing if a die is fair (goodness of fit)</li>
+                                <li>Analyzing survey responses (independence)</li>
+                                <li>Comparing observed vs expected outcomes</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="formula-card">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">📝 Step-by-Step Procedure</h3>
+                        <div class="step-box"><strong>Step 1:</strong> State H₀ (observed = expected) and H₁</div>
+                        <div class="step-box"><strong>Step 2:</strong> Choose significance level α</div>
+                        <div class="step-box"><strong>Step 3:</strong> Calculate expected frequencies Eᵢ</div>
+                        <div class="step-box"><strong>Step 4:</strong> Compute χ² = Σ(O-E)²/E</div>
+                        <div class="step-box"><strong>Step 5:</strong> Find critical χ² from χ²-table (Table A.4)</div>
+                        <div class="step-box"><strong>Step 6:</strong> Reject H₀ if χ² > χ²_{α, df}</div>
+                    </div>
+                </div>
+
+                <div class="formula-card mt-4">
+                    <h3 class="text-xl font-bold text-blue-800 mb-3">📊 Example: Goodness of Fit</h3>
+                    <div class="example-box">
+                        <p class="font-semibold text-blue-700 text-lg">Question:</p>
+                        <p class="text-gray-700 mt-2">A die is rolled 60 times. Observed: [10,8,12,9,11,10]. Test if the die is fair at α=0.05.</p>
+                        <p class="font-semibold text-blue-700 mt-4">Solution:</p>
+                        <ul class="list-decimal list-inside space-y-2 mt-2">
+                            <li>Expected frequency for each face = 60/6 = 10</li>
+                            <li>χ² = (10-10)²/10 + (8-10)²/10 + (12-10)²/10 + (9-10)²/10 + (11-10)²/10 + (10-10)²/10</li>
+                            <li>χ² = 0 + 0.4 + 0.4 + 0.1 + 0.1 + 0 = <strong>1.0</strong></li>
+                            <li>Critical χ²(0.05, 5) = <strong>11.07</strong> (from Table A.4)</li>
+                            <li>Since 1.0 < 11.07, <strong class="text-green-600">Fail to Reject H₀</strong> - Die is fair</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistical Tables - Complete from PDF -->
+        <div id="tables" class="section-content hidden">
+            <div class="glass-card p-8">
+                <h2 class="section-title"> Statistical Critical Value Tables</h2>
+                <p class="text-gray-700 mb-4">Based on the official statistical tables from the PDF document</p>
+                
+                <!-- Z-Table - Cumulative Standardized Normal Distribution -->
+                <h3 class="sub-title">📊 Z-Distribution - Cumulative Standardized Normal Distribution</h3>
+                <div class="critical-table">
+                    <table class="w-full">
+                        <thead> <tr><th>z</th><th>0.00</th><th>0.01</th><th>0.02</th><th>0.03</th><th>0.04</th><th>0.05</th><th>0.06</th><th>0.07</th><th>0.08</th><th>0.09</th></tr> </thead>
+                        <tbody>
+                            <tr><td class="font-bold">0.0</td><td>0.5000</td><td>0.5040</td><td>0.5080</td><td>0.5120</td><td>0.5160</td><td>0.5199</td><td>0.5239</td><td>0.5279</td><td>0.5319</td><td>0.5359</td></tr>
+                            <tr><td class="font-bold">0.1</td><td>0.5398</td><td>0.5438</td><td>0.5478</td><td>0.5517</td><td>0.5557</td><td>0.5596</td><td>0.5636</td><td>0.5675</td><td>0.5714</td><td>0.5753</td></tr>
+                            <tr><td class="font-bold">0.2</td><td>0.5793</td><td>0.5832</td><td>0.5871</td><td>0.5910</td><td>0.5948</td><td>0.5987</td><td>0.6026</td><td>0.6064</td><td>0.6103</td><td>0.6141</td></tr>
+                            <tr><td class="font-bold">0.3</td><td>0.6179</td><td>0.6217</td><td>0.6255</td><td>0.6293</td><td>0.6331</td><td>0.6368</td><td>0.6406</td><td>0.6443</td><td>0.6480</td><td>0.6517</td></tr>
+                            <tr><td class="font-bold">0.4</td><td>0.6554</td><td>0.6591</td><td>0.6628</td><td>0.6664</td><td>0.6700</td><td>0.6736</td><td>0.6772</td><td>0.6808</td><td>0.6844</td><td>0.6879</td></tr>
+                            <tr><td class="font-bold">0.5</td><td>0.6915</td><td>0.6950</td><td>0.6985</td><td>0.7019</td><td>0.7054</td><td>0.7088</td><td>0.7123</td><td>0.7157</td><td>0.7190</td><td>0.7224</td></tr>
+                            <tr><td class="font-bold">0.6</td><td>0.7257</td><td>0.7291</td><td>0.7324</td><td>0.7357</td><td>0.7389</td><td>0.7422</td><td>0.7454</td><td>0.7486</td><td>0.7517</td><td>0.7549</td></tr>
+                            <tr><td class="font-bold">0.7</td><td>0.7580</td><td>0.7611</td><td>0.7642</td><td>0.7673</td><td>0.7704</td><td>0.7734</td><td>0.7764</td><td>0.7794</td><td>0.7823</td><td>0.7852</td></tr>
+                            <tr><td class="font-bold">0.8</td><td>0.7881</td><td>0.7910</td><td>0.7939</td><td>0.7967</td><td>0.7995</td><td>0.8023</td><td>0.8051</td><td>0.8078</td><td>0.8106</td><td>0.8133</td></tr>
+                            <tr><td class="font-bold">0.9</td><td>0.8159</td><td>0.8186</td><td>0.8212</td><td>0.8238</td><td>0.8264</td><td>0.8289</td><td>0.8315</td><td>0.8340</td><td>0.8365</td><td>0.8389</td></tr>
+                            <tr><td class="font-bold">1.0</td><td>0.8413</td><td>0.8438</td><td>0.8461</td><td>0.8485</td><td>0.8508</td><td>0.8531</td><td>0.8554</td><td>0.8577</td><td>0.8599</td><td>0.8621</td></tr>
+                            <tr><td class="font-bold">1.6</td><td>0.9452</td><td>0.9463</td><td>0.9474</td><td>0.9484</td><td>0.9495</td><td>0.9505</td><td>0.9515</td><td>0.9525</td><td>0.9535</td><td>0.9545</td></tr>
+                            <tr><td class="font-bold">1.9</td><td>0.9713</td><td>0.9719</td><td>0.9726</td><td>0.9732</td><td>0.9738</td><td>0.9744</td><td>0.9750</td><td>0.9756</td><td>0.9761</td><td>0.9767</td></tr>
+                            <tr><td class="font-bold">2.0</td><td>0.9772</td><td>0.9778</td><td>0.9783</td><td>0.9788</td><td>0.9793</td><td>0.9798</td><td>0.9803</td><td>0.9808</td><td>0.9812</td><td>0.9817</td></tr>
+                            <tr><td class="font-bold">2.5</td><td>0.9938</td><td>0.9940</td><td>0.9941</td><td>0.9943</td><td>0.9945</td><td>0.9946</td><td>0.9948</td><td>0.9949</td><td>0.9951</td><td>0.9952</td></tr>
+                            <tr><td class="font-bold">3.0</td><td>0.9987</td><td>0.9987</td><td>0.9987</td><td>0.9988</td><td>0.9988</td><td>0.9989</td><td>0.9989</td><td>0.9989</td><td>0.9990</td><td>0.9990</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- F-Table from PDF - Critical Values of F (5%) -->
+                <h3 class="sub-title">📊 F-Distribution Critical Values (α = 0.05)</h3>
+                <div class="critical-table">
+                    <table class="w-full">
+                        <thead> <tr><th>df₁\df₂</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr> </thead>
+                        <tbody>
+                            <tr><td class="font-bold">1</td><td>161.45</td><td>199.50</td><td>215.71</td><td>224.58</td><td>230.16</td><td>233.99</td><td>236.77</td><td>238.88</td><td>240.54</td><td>241.88</td></tr>
+                            <tr><td class="font-bold">2</td><td>18.513</td><td>19.000</td><td>19.164</td><td>19.247</td><td>19.296</td><td>19.330</td><td>19.353</td><td>19.371</td><td>19.385</td><td>19.396</td></tr>
+                            <tr><td class="font-bold">3</td><td>10.128</td><td>9.552</td><td>9.277</td><td>9.117</td><td>9.013</td><td>8.941</td><td>8.887</td><td>8.845</td><td>8.812</td><td>8.786</td></tr>
+                            <tr><td class="font-bold">4</td><td>7.709</td><td>6.944</td><td>6.591</td><td>6.388</td><td>6.256</td><td>6.163</td><td>6.094</td><td>6.041</td><td>5.999</td><td>5.964</td></tr>
+                            <tr><td class="font-bold">5</td><td>6.608</td><td>5.786</td><td>5.409</td><td>5.192</td><td>5.050</td><td>4.950</td><td>4.876</td><td>4.818</td><td>4.772</td><td>4.735</td></tr>
+                            <tr><td class="font-bold">6</td><td>5.987</td><td>5.143</td><td>4.757</td><td>4.534</td><td>4.387</td><td>4.284</td><td>4.207</td><td>4.147</td><td>4.099</td><td>4.060</td></tr>
+                            <tr><td class="font-bold">7</td><td>5.591</td><td>4.737</td><td>4.347</td><td>4.120</td><td>3.972</td><td>3.866</td><td>3.787</td><td>3.726</td><td>3.677</td><td>3.637</td></tr>
+                            <tr><td class="font-bold">8</td><td>5.318</td><td>4.459</td><td>4.066</td><td>3.838</td><td>3.688</td><td>3.581</td><td>3.501</td><td>3.438</td><td>3.388</td><td>3.347</td></tr>
+                            <tr><td class="font-bold">9</td><td>5.117</td><td>4.256</td><td>3.863</td><td>3.633</td><td>3.482</td><td>3.374</td><td>3.293</td><td>3.230</td><td>3.179</td><td>3.137</td></tr>
+                            <tr><td class="font-bold">10</td><td>4.965</td><td>4.103</td><td>3.708</td><td>3.478</td><td>3.326</td><td>3.217</td><td>3.135</td><td>3.072</td><td>3.020</td><td>2.978</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- T-Table - Complete with degrees of freedom -->
+<h3 class="sub-title">📊 T-Distribution Critical Values (Two-tailed)</h3>
+<div class="critical-table">
+    <table class="w-full">
+        <thead>
+            <tr>
+                <th>df</th>
+                <th>α=0.20</th>
+                <th>α=0.10</th>
+                <th>α=0.05</th>
+                <th>α=0.02</th>
+                <th>α=0.01</th>
+                <th>α=0.001</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td class="font-bold">1</td><td>3.078</td><td>6.314</td><td>12.706</td><td>31.821</td><td>63.657</td><td>636.619</td></tr>
+            <tr><td class="font-bold">2</td><td>1.886</td><td>2.920</td><td>4.303</td><td>6.965</td><td>9.925</td><td>31.599</td></tr>
+            <tr><td class="font-bold">3</td><td>1.638</td><td>2.353</td><td>3.182</td><td>4.541</td><td>5.841</td><td>12.924</td></tr>
+            <tr><td class="font-bold">4</td><td>1.533</td><td>2.132</td><td>2.776</td><td>3.747</td><td>4.604</td><td>8.610</td></tr>
+            <tr><td class="font-bold">5</td><td>1.476</td><td>2.015</td><td>2.571</td><td>3.365</td><td>4.032</td><td>6.869</td></tr>
+            <tr><td class="font-bold">6</td><td>1.440</td><td>1.943</td><td>2.447</td><td>3.143</td><td>3.707</td><td>5.959</td></tr>
+            <tr><td class="font-bold">7</td><td>1.415</td><td>1.895</td><td>2.365</td><td>2.998</td><td>3.499</td><td>5.408</td></tr>
+            <tr><td class="font-bold">8</td><td>1.397</td><td>1.860</td><td>2.306</td><td>2.896</td><td>3.355</td><td>5.041</td></tr>
+            <tr><td class="font-bold">9</td><td>1.383</td><td>1.833</td><td>2.262</td><td>2.821</td><td>3.250</td><td>4.781</td></tr>
+            <tr><td class="font-bold">10</td><td>1.372</td><td>1.812</td><td>2.228</td><td>2.764</td><td>3.169</td><td>4.587</td></tr>
+            <tr><td class="font-bold">11</td><td>1.363</td><td>1.796</td><td>2.201</td><td>2.718</td><td>3.106</td><td>4.437</td></tr>
+            <tr><td class="font-bold">12</td><td>1.356</td><td>1.782</td><td>2.179</td><td>2.681</td><td>3.055</td><td>4.318</td></tr>
+            <tr><td class="font-bold">13</td><td>1.350</td><td>1.771</td><td>2.160</td><td>2.650</td><td>3.012</td><td>4.221</td></tr>
+            <tr><td class="font-bold">14</td><td>1.345</td><td>1.761</td><td>2.145</td><td>2.624</td><td>2.977</td><td>4.140</td></tr>
+            <tr><td class="font-bold">15</td><td>1.341</td><td>1.753</td><td>2.131</td><td>2.602</td><td>2.947</td><td>4.073</td></tr>
+            <tr><td class="font-bold">16</td><td>1.337</td><td>1.746</td><td>2.120</td><td>2.583</td><td>2.921</td><td>4.015</td></tr>
+            <tr><td class="font-bold">17</td><td>1.333</td><td>1.740</td><td>2.110</td><td>2.567</td><td>2.898</td><td>3.965</td></tr>
+            <tr><td class="font-bold">18</td><td>1.330</td><td>1.734</td><td>2.101</td><td>2.552</td><td>2.878</td><td>3.922</td></tr>
+            <tr><td class="font-bold">19</td><td>1.328</td><td>1.729</td><td>2.093</td><td>2.539</td><td>2.861</td><td>3.883</td></tr>
+            <tr><td class="font-bold">20</td><td>1.325</td><td>1.725</td><td>2.086</td><td>2.528</td><td>2.845</td><td>3.850</td></tr>
+            <tr><td class="font-bold">21</td><td>1.323</td><td>1.721</td><td>2.080</td><td>2.518</td><td>2.831</td><td>3.819</td></tr>
+            <tr><td class="font-bold">22</td><td>1.321</td><td>1.717</td><td>2.074</td><td>2.508</td><td>2.819</td><td>3.792</td></tr>
+            <tr><td class="font-bold">23</td><td>1.319</td><td>1.714</td><td>2.069</td><td>2.500</td><td>2.807</td><td>3.768</td></tr>
+            <tr><td class="font-bold">24</td><td>1.318</td><td>1.711</td><td>2.064</td><td>2.492</td><td>2.797</td><td>3.745</td></tr>
+            <tr><td class="font-bold">25</td><td>1.316</td><td>1.708</td><td>2.060</td><td>2.485</td><td>2.787</td><td>3.725</td></tr>
+            <tr><td class="font-bold">26</td><td>1.315</td><td>1.706</td><td>2.056</td><td>2.479</td><td>2.779</td><td>3.707</td></tr>
+            <tr><td class="font-bold">27</td><td>1.314</td><td>1.703</td><td>2.052</td><td>2.473</td><td>2.771</td><td>3.690</td></tr>
+            <tr><td class="font-bold">28</td><td>1.313</td><td>1.701</td><td>2.048</td><td>2.467</td><td>2.763</td><td>3.674</td></tr>
+            <tr><td class="font-bold">29</td><td>1.311</td><td>1.699</td><td>2.045</td><td>2.462</td><td>2.756</td><td>3.659</td></tr>
+            <tr><td class="font-bold">30</td><td>1.310</td><td>1.697</td><td>2.042</td><td>2.457</td><td>2.750</td><td>3.646</td></tr>
+            <tr><td class="font-bold">40</td><td>1.303</td><td>1.684</td><td>2.021</td><td>2.423</td><td>2.704</td><td>3.551</td></tr>
+            <tr><td class="font-bold">50</td><td>1.299</td><td>1.676</td><td>2.009</td><td>2.403</td><td>2.678</td><td>3.496</td></tr>
+            <tr><td class="font-bold">60</td><td>1.296</td><td>1.671</td><td>2.000</td><td>2.390</td><td>2.660</td><td>3.460</td></tr>
+            <tr><td class="font-bold">80</td><td>1.292</td><td>1.664</td><td>1.990</td><td>2.374</td><td>2.639</td><td>3.416</td></tr>
+            <tr><td class="font-bold">100</td><td>1.290</td><td>1.660</td><td>1.984</td><td>2.364</td><td>2.626</td><td>3.390</td></tr>
+            <tr><td class="font-bold">∞</td><td>1.282</td><td>1.645</td><td>1.960</td><td>2.326</td><td>2.576</td><td>3.291</td></tr>
+        </tbody>
+    </table>
+</div>
+                <!-- Chi-Square Table from PDF -->
+                <h3 class="sub-title">📐 Chi-Square Critical Values (χ² Distribution)</h3>
+                <div class="critical-table">
+                    <table class="w-full">
+                        <thead> <tr><th>df</th><th>5% (α=0.05)</th><th>1% (α=0.01)</th><th>0.1% (α=0.001)</th></tr> </thead>
+                        <tbody>
+                            <tr><td class="font-bold">1</td><td>3.841</td><td>6.635</td><td>10.828</td></tr>
+                            <tr><td class="font-bold">2</td><td>5.991</td><td>9.210</td><td>13.816</td></tr>
+                            <tr><td class="font-bold">3</td><td>7.815</td><td>11.345</td><td>16.266</td></tr>
+                            <tr><td class="font-bold">4</td><td>9.488</td><td>13.277</td><td>18.467</td></tr>
+                            <tr><td class="font-bold">5</td><td>11.070</td><td>15.086</td><td>20.515</td></tr>
+                            <tr><td class="font-bold">6</td><td>12.592</td><td>16.812</td><td>22.458</td></tr>
+                            <tr><td class="font-bold">7</td><td>14.067</td><td>18.475</td><td>24.322</td></tr>
+                            <tr><td class="font-bold">8</td><td>15.507</td><td>20.090</td><td>26.125</td></tr>
+                            <tr><td class="font-bold">9</td><td>16.919</td><td>21.666</td><td>27.877</td></tr>
+                            <tr><td class="font-bold">10</td><td>18.307</td><td>23.209</td><td>29.588</td></tr>
+                            <tr><td class="font-bold">11</td><td>19.675</td><td>24.725</td><td>31.264</td></tr>
+                            <tr><td class="font-bold">12</td><td>21.026</td><td>26.217</td><td>32.910</td></tr>
+                            <tr><td class="font-bold">13</td><td>22.362</td><td>27.688</td><td>34.528</td></tr>
+                            <tr><td class="font-bold">14</td><td>23.685</td><td>29.141</td><td>36.123</td></tr>
+                            <tr><td class="font-bold">15</td><td>24.996</td><td>30.578</td><td>37.697</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Department Footer at Bottom -->
+    <div class="dept-footer">
+        <p><i class="fas fa-book mr-2"></i> <strong>Course</strong> : Fundamentals of Data Science and Analytics - 23AD46C </p>
+        <p><i class="fas fa-user-tie mr-2"></i> <strong>Course Instructor & Mentor </strong> : Dr. J . Naskath , Associate Professor
+        <p><i class="fas fa-envelope mr-2"></i> <strong>Mail</strong> : naskat@nec.edu.in</span>
+        <p><i class="fas fa-chalkboard-teacher mr-2"></i> <strong>Department</strong> : Artificial Intelligence & Data Science </p>
+        <div class="developer">
+            <p><i class="fas fa-code mr-2"></i> Developer<strong> : T. Akshaya</strong> | Statistical Learning Platform</p>
+            <p class="text-sm mt-1"> © 2026 - Complete Guide to CO4 & CO5 | Based on Official Statistical Tables</p>
+        </div>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            document.querySelectorAll('.section-content').forEach(section => {
+                section.classList.add('hidden');
+            });
+            document.getElementById(sectionId).classList.remove('hidden');
+            
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('tab-active');
+            });
+            document.getElementById(`tab-${sectionId}`).classList.add('tab-active');
+        }
+        
+        showSection('co4');
+    </script>
+</div>
+</body>
+</html>
